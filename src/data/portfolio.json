@@ -1,11 +1,11 @@
 {
   "about": {
     "name": "Nicholas Tanugroho",
-    "title": "Data Enthusiast",
+    "title": "Junior iOS Developer",
     "introduction": [
       "Hi there!",
-      "I'm a passionate tech and data enthusiast, constantly driven by curiosity and the desire to grow.",
-      "Currently learning about iOS development and ecosystem at Apple Developer Academy @UC, Jakarta.  I learn how to develop a clean and impactful app within the iOS ecosystem.",
+      "I'm an entry level iOS Developer, constantly driven by curiosity and the desire to grow.",
+      "Having a privilege to learn about iOS development and ecosystem at Apple Developer Academy @UC, Jakarta.  I learn how to develop a clean and impactful app within the iOS ecosystem.",
       "I had the privilege of learning from the Bangkit Academy by Google, Traveloka, and The GOTO Group, where I pursued the Machine Learning Path.",
       "I thrive on discovering new knowledge and taking bold steps beyond my comfort zone. Whether it's diving into cutting-edge technologies or tackling unfamiliar challenges, I'm always eager to push myself and keep evolving."
     ],
@@ -17,7 +17,7 @@
     {
       "company": "Apple Developer Academy @ UC, Jakarta",
       "role": "iOS Developer Intern",
-      "duration": "March 2026 - Present",
+      "duration": "March 2026 - December 2026",
       "description": [
         "Developed 7 applications and prototypes using Swift and SwiftUI as part of multidisciplinary product teams.",
         "Conducted multiple user interviews and usability tests to validate product decisions and iterate on application features.",
@@ -165,9 +165,35 @@
         "CoreMLTools"
       ],
       "description": "immersive iOS e-reading application in SwiftUI that dynamically adapts the reading environment based on the narrative's emotional tone.",
-      "role": "ML Engineer",
-      "learnings": "I learn how to effectively use CoreML tools to wrap model.",
+      "role": "ML Engineer & iOS Developer",
+      "learnings": "I learn how to effectively use CoreML tools to wrap model and integrate musicKit API.",
       "image": "/Booksify.jpg"
+    },
+    {
+      "title": "Kataku",
+      "techStack": [
+        "Swift",
+        "CoreML",
+        "Natural Language Processing"
+      ],
+      "description": "An iOS study companion designed to help hearing impaired students build Indonesian vocabulary and practice spoken pronunciation at their own pace. Built natively for iOS 18+ with SwiftUI and SwiftData, KATAKU pairs a custom, pure-Swift FSRS-6 (Free Spaced Repetition Scheduler) engine with a privacy-first, offline machine learning stack.",
+      "role": "ML Engineer & iOS Developer",
+      "learnings": "I learn how to effectively use CoreML tools to wrap model.",
+      "image": "/Kataku.png"
+    },
+    {
+      "title": "Meepo: Meet Your People",
+      "techStack": [
+        "Swift",
+        "Network Framework",
+        "CoreBluetooth",
+        "CryptoKit",
+        "CoreLocation"
+      ],
+      "description": "An offline-first iOS communication and coordination app built for disaster relief posts when cellular networks and internet access are unavailable. Coordinators, volunteers, and people on-site can form private groups via QR codes or invite links and exchange critical updates without any backend server.",
+      "role": "iOS Developer",
+      "learnings": "I learn how to utilise Network Framework & CoreBluetooth to create a custom mesh system network",
+      "image": "/Meepo.png"
     }
   ],
   "blogs": [
